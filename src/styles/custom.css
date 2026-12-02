@@ -1,0 +1,49 @@
+/* Brand colours override Bootswatch Sandstone's primary colour. */
+:root,
+[data-bs-theme="light"] {
+  --paya-green: #2e6b4f;
+  --paya-green-dark: #234f3a;
+  --paya-cream: #f8f3ea;
+  --bs-primary: #2e6b4f;
+  --bs-primary-rgb: 46, 107, 79;
+  --bs-link-color: #2e6b4f;
+  --bs-link-color-rgb: 46, 107, 79;
+  --bs-link-hover-color: #234f3a;
+  --bs-link-hover-color-rgb: 35, 79, 58;
+}
+
+body {
+  background-color: var(--paya-cream);
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--paya-green);
+  --bs-btn-border-color: var(--paya-green);
+  --bs-btn-hover-bg: var(--paya-green-dark);
+  --bs-btn-hover-border-color: var(--paya-green-dark);
+  --bs-btn-active-bg: var(--paya-green-dark);
+  --bs-btn-active-border-color: var(--paya-green-dark);
+  --bs-btn-disabled-bg: var(--paya-green);
+  --bs-btn-disabled-border-color: var(--paya-green);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--paya-green);
+  --bs-btn-border-color: var(--paya-green);
+  --bs-btn-hover-bg: var(--paya-green);
+  --bs-btn-hover-border-color: var(--paya-green);
+  --bs-btn-active-bg: var(--paya-green);
+  --bs-btn-active-border-color: var(--paya-green);
+}
+
+.nav-pills .nav-link.active {
+  background-color: var(--paya-green);
+}
+
+.card-lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem
