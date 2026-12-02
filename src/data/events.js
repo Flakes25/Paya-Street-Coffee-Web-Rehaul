@@ -1,0 +1,72 @@
+// DUMMY events written for the rehaul.
+// The live site only shows "Paya Event #1" to "#5" with no details.
+export const eventTypes = [
+  { id: "all", label: "All" },
+  { id: "popup", label: "Pop-ups" },
+  { id: "market", label: "Markets" },
+  { id: "workshop", label: "Workshops" },
+  { id: "community", label: "Community" },
+];
+
+export const events = [
+  {
+    id: "sunday-popup-market",
+    title: "Sunday Pop-Up Market",
+    summary: "Our mobile bar joins local makers for a morning of coffee, crafts and good vibes.",
+    eventDate: "2027-01-17",
+    venue: "Clark Freeport Zone Open Grounds",
+    city: "Mabalacat City",
+    typeId: "market",
+    tone: "green",
+  },
+  {
+    id: "latte-art-basics",
+    title: "Latte Art Basics",
+    summary: "A beginner-friendly session with our baristas. Learn to steam milk and pour your first heart.",
+    eventDate: "2027-02-07",
+    venue: "Paya St. Don Ramon",
+    city: "San Fernando",
+    typeId: "workshop",
+    tone: "cream",
+  },
+  {
+    id: "acoustic-cafe-night",
+    title: "Cafe Night with Live Acoustics",
+    summary: "Slow evening, live acoustic sets and a limited-run drink menu.",
+    eventDate: "2027-02-13",
+    venue: "Paya St. Orchard",
+    city: "San Fernando",
+    typeId: "community",
+    tone: "strawberry",
+  },
+  {
+    id: "private-event-bar",
+    title: "Private Event Coffee Bar",
+    summary: "Book Paya for weddings, birthdays and company events. We bring the bar to you.",
+    eventDate: "2027-03-06",
+    venue: "Your venue",
+    city: "Pampanga",
+    typeId: "popup",
+    tone: "espresso",
+  },
+  {
+    id: "christmas-lights-popup",
+    title: "Christmas Lights Pop-Up",
+    summary: "A cozy holiday pop-up serving seasonal drinks near the city's festive lights.",
+    eventDate: "2026-12-12",
+    venue: "City Center Plaza",
+    city: "San Fernando",
+    typeId: "popup",
+    tone: "night",
+  },
+  {
+    id: "anniversary-weekend",
+    title: "Branch Anniversary Weekend",
+    summary: "Free-cookie weekend and discounted signatures for our regulars.",
+    eventDate: "2026-09-20",
+    venue: "Paya St. New Point Mall",
+    city: "Angeles City",
+    typeId: "community",
+    tone: "matcha",
+  },
+];
