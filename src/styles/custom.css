@@ -320,3 +320,87 @@ body {
     transform: none;
   }
 }
+
+/* ---------- Pop-out quick link tiles ---------- */
+@keyframes popFloat {
+  0%,
+  100% {
+    transform: translateX(-50%) translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateX(-50%) translateY(-8px) rotate(2deg);
+  }
+}
+
+.quick-tile-col {
+  padding-top: 3.5rem; /* room for the image that rises above the card */
+}
+
+.quick-tile {
+  overflow: visible;
+  transition: box-shadow 0.3s ease;
+}
+
+.quick-tile-media {
+  position: relative;
+  height: 7rem;
+}
+
+/* soft coloured disc behind the image */
+.quick-tile-media::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0.25rem;
+  width: 78%;
+  aspect-ratio: 1;
+  max-height: 100%;
+  border-radius: 50%;
+  background: var(--tile-bg);
+  transform: translateX(-50%);
+  transition: transform 0.4s ease;
+}
+
+.quick-tile-image {
+  position: absolute;
+  left: 50%;
+  bottom: 0.5rem;
+  height: 10rem;
+  width: auto;
+  max-width: 92%;
+  object-fit: contain;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 12px 12px rgba(0, 0, 0, 0.25));
+  transition: transform 0.4s ease, filter 0.4s ease;
+  animation: popFloat 6s ease-in-out infinite;
+}
+
+.quick-tile:hover {
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.15) !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .quick-tile:hover .quick-tile-image {
+    animation: none;
+    transform: translateX(-50%) translateY(-14px) rotate(-4deg) scale(1.06);
+    filter: drop-shadow(0 20px 18px rgba(0, 0, 0, 0.3));
+  }
+
+  .quick-tile:hover .quick-tile-media::before {
+    transform: translateX(-50%) scale(1.08);
+  }
+}
+
+@media (min-width: 768px) {
+  .quick-tile-col {
+    padding-top: 4.5rem;
+  }
+
+  .quick-tile-media {
+    height: 9rem;
+  }
+
+  .quick-tile-image {
+    height: 13rem;
+  }
+}
