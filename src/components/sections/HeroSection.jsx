@@ -1,5 +1,5 @@
 import AppButton from "../ui/AppButton";
-import PlaceholderArt from "../ui/PlaceholderArt";
+import AppImage from "../ui/AppImage";
 import { siteInfo } from "../../data/siteInfo";
 
 export default function HeroSection() {
@@ -22,7 +22,7 @@ export default function HeroSection() {
           </div>
           <div className="col-lg-6">
             <div className="rounded-4 overflow-hidden shadow">
-              <PlaceholderArt kind="cup" tone="green" label="Illustration of a Paya coffee cup" />
+              <AppImage folder="site" id="hero" kind="cup" tone="green" label="A Paya St. Coffee drink" />
             </div>
           </div>
         </div>

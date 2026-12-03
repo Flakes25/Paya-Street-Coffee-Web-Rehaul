@@ -1,10 +1,10 @@
-import PlaceholderArt from "../ui/PlaceholderArt";
+import AppImage from "../ui/AppImage";
 import { formatPrice } from "../../utils/formatters";
 
 export default function MenuItemCard({ item }) {
   return (
     <article className="card h-100 border-0 shadow-sm card-lift overflow-hidden">
-      <PlaceholderArt kind={item.artKind} tone={item.tone} label={`${item.name} illustration`} />
+      <AppImage folder="menu" id={item.id} kind={item.artKind} tone={item.tone} label={item.name} />
       <div className="card-body d-flex flex-column">
         <div className="d-flex justify-content-between align-items-start gap-2">
           <h3 className="h5 card-title mb-1">{item.name}</h3>

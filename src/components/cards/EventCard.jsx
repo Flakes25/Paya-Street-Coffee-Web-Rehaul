@@ -1,4 +1,4 @@
-import PlaceholderArt from "../ui/PlaceholderArt";
+import AppImage from "../ui/AppImage";
 import { eventTypes } from "../../data/events";
 import { formatEventDate, isUpcomingDate } from "../../utils/formatters";
 
@@ -8,7 +8,7 @@ export default function EventCard({ event }) {
 
   return (
     <article className="card h-100 border-0 shadow-sm card-lift overflow-hidden">
-      <PlaceholderArt kind="event" tone={event.tone} label={`${event.title} illustration`} />
+      <AppImage folder="events" id={event.id} kind="event" tone={event.tone} label={event.title} />
       <div className="card-body d-flex flex-column">
         <div className="d-flex flex-wrap gap-1 mb-2">
           <span className="badge text-bg-primary">{typeLabel}</span>

@@ -149,7 +149,7 @@ src/
     forms/     FormField, ContactForm
     sections/  HeroSection, QuickLinkTiles, StatsRow, CtaBanner, FaqAccordion
   pages/       HomePage, MenuPage, BranchesPage, EventsPage, MerchPage, AboutPage, ContactPage, OrderPage, NotFoundPage
-  data/        All dummy data (see below) aux
+  data/        All dummy data
   hooks/       usePageTitle
   utils/       formatters, artTones
   styles/      custom.css (brand colours and small helpers)

@@ -1,5 +1,5 @@
 import AppButton from "../components/ui/AppButton";
-import PlaceholderArt from "../components/ui/PlaceholderArt";
+import AppImage from "../components/ui/AppImage";
 import SectionHeading from "../components/ui/SectionHeading";
 import HeroSection from "../components/sections/HeroSection";
 import QuickLinkTiles from "../components/sections/QuickLinkTiles";
@@ -66,7 +66,7 @@ export default function HomePage() {
         <div className="row align-items-center g-5">
           <div className="col-lg-6">
             <div className="rounded-4 overflow-hidden shadow-sm">
-              <PlaceholderArt kind="mug" tone="cream" label="Illustration of a Paya mug" />
+              <AppImage folder="site" id="story" kind="mug" tone="cream" label="Inside a Paya St. branch" />
             </div>
           </div>
           <div className="col-lg-6">

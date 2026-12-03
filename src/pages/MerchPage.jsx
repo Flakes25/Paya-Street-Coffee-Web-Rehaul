@@ -96,9 +96,7 @@ export default function MerchPage() {
           />
         )}
 
-        <p className="text-center text-body-secondary small mt-5 mb-0">
-          Products and prices shown are sample data for this website concept.
-        </p>
+    
       </section>
 
       <section className="bg-body-tertiary py-5">

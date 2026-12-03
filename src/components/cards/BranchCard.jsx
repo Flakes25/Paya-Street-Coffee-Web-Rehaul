@@ -1,4 +1,4 @@
-import PlaceholderArt from "../ui/PlaceholderArt";
+import AppImage from "../ui/AppImage";
 import AppButton from "../ui/AppButton";
 import { formatTime } from "../../utils/formatters";
 
@@ -7,7 +7,7 @@ export default function BranchCard({ branch }) {
 
   return (
     <article className="card h-100 border-0 shadow-sm card-lift overflow-hidden">
-      <PlaceholderArt kind="pin" tone={branch.tone} label={`${branch.name} branch illustration`} />
+      <AppImage folder="branches" id={branch.id} kind="pin" tone={branch.tone} label={`Paya St. ${branch.name} branch`} />
       <div className="card-body d-flex flex-column">
         <div className="d-flex justify-content-between align-items-start gap-2 mb-1">
           <h3 className="h5 card-title mb-0">{branch.name}</h3>

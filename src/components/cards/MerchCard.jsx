@@ -1,11 +1,11 @@
-import PlaceholderArt from "../ui/PlaceholderArt";
+import AppImage from "../ui/AppImage";
 import AppButton from "../ui/AppButton";
 import { formatPrice } from "../../utils/formatters";
 
 export default function MerchCard({ product }) {
   return (
     <article className="card h-100 border-0 shadow-sm card-lift overflow-hidden">
-      <PlaceholderArt kind={product.artKind} tone={product.tone} label={`${product.name} illustration`} />
+      <AppImage folder="merch" id={product.id} kind={product.artKind} tone={product.tone} label={product.name} />
       <div className="card-body d-flex flex-column">
         <h3 className="h6 card-title">{product.name}</h3>
         <p className="text-body-secondary small flex-grow-1">{product.description}</p>

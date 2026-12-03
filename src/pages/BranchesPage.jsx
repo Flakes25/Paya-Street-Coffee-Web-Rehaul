@@ -85,9 +85,7 @@ export default function BranchesPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-center text-body-secondary small mt-3 mb-0">
-            Addresses and details shown are sample data for this website concept.
-          </p>
+          
         </div>
       </section>
 

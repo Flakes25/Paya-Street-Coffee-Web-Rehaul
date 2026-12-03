@@ -1,6 +1,6 @@
 import PageHeader from "../components/ui/PageHeader";
 import SectionHeading from "../components/ui/SectionHeading";
-import PlaceholderArt from "../components/ui/PlaceholderArt";
+import AppImage from "../components/ui/AppImage";
 import StatsRow from "../components/sections/StatsRow";
 import CtaBanner from "../components/sections/CtaBanner";
 import ValueCard from "../components/cards/ValueCard";
@@ -50,7 +50,7 @@ export default function AboutPage() {
           </div>
           <div className="col-lg-6">
             <div className="rounded-4 overflow-hidden shadow-sm">
-              <PlaceholderArt kind="cup" tone="cream" label="Illustration of a Paya coffee cup" />
+              <AppImage folder="site" id="about" kind="cup" tone="cream" label="The Paya St. Coffee team and shop" />
             </div>
           </div>
         </div>

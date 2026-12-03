@@ -77,9 +77,7 @@ export default function MenuPage() {
           />
         )}
 
-        <p className="text-center text-body-secondary small mt-5 mb-0">
-          Prices shown are sample data for this website concept.
-        </p>
+       
       </section>
 
       <CtaBanner
