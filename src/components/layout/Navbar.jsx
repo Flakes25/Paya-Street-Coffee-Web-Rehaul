@@ -11,7 +11,7 @@ export default function Navbar() {
   const closeMenu = () => setIsOpen(false);
 
   return (
-    <nav className="navbar navbar-expand-lg bg-body sticky-top shadow-sm">
+    <nav className="navbar navbar-expand-lg navbar-glass sticky-top">
       <div className="container">
         <Link to="/" className="navbar-brand d-flex align-items-center gap-2 fw-bold" onClick={closeMenu}>
           <BrandMark size={34} />
