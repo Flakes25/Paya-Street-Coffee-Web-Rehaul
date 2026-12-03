@@ -1,5 +1,5 @@
 // The three founders' first names come from a public Pampanga360 profile.
-// Surnames and all staff entries are DUMMY placeholders.
+// Surnames and all staff entries are placeholders.
 export const teamMembers = [
   {
     id: "lester",

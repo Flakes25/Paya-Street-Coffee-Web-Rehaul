@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 
-// Renders a router link (to), an external/mail link (href) or a button.
 export default function AppButton({
   children,
   to,
